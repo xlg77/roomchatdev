@@ -192,6 +192,36 @@ function App() {
           </div>
         </section>
 
+        <section className="faq-section" id="faq">
+          <div className="section-heading">
+            <span className="section-kicker">ROOMCHAT FAQ</span>
+            <h2>RoomChat 자주 묻는 질문.</h2>
+            <p>RoomChat의 이용 방법과 주요 기능을 확인해 보세요.</p>
+          </div>
+          <div className="faq-list">
+            <details className="faq-item">
+              <summary>RoomChat은 어떤 서비스인가요?</summary>
+              <p>RoomChat은 공개 채널에서 여러 사람과 실시간으로 대화하고, 친구와 개인 메시지를 주고받을 수 있는 웹 기반 채팅 커뮤니티입니다.</p>
+            </details>
+            <details className="faq-item">
+              <summary>프로그램 설치 없이 이용할 수 있나요?</summary>
+              <p>네. 웹 브라우저에서 RoomChat 사이트를 열어 이용할 수 있으며, PC와 모바일 브라우저를 지원합니다.</p>
+            </details>
+            <details className="faq-item">
+              <summary>이미지와 GIF도 공유할 수 있나요?</summary>
+              <p>네. 채팅에서 이미지와 GIF 등 미디어를 공유할 수 있고, 지원되는 YouTube 콘텐츠는 대화 안에서 미리 볼 수 있습니다.</p>
+            </details>
+            <details className="faq-item">
+              <summary>친구와 개인적으로 대화할 수 있나요?</summary>
+              <p>친구와 다이렉트 메시지(DM)를 주고받을 수 있습니다. 공개 채널 대화와 개인 대화를 한 서비스에서 이용할 수 있습니다.</p>
+            </details>
+            <details className="faq-item">
+              <summary>RoomChat은 어디에서 시작하나요?</summary>
+              <p>RoomChat 공식 채팅 사이트에서 바로 시작할 수 있습니다. <a href="https://xlg77.github.io/roomchat/">RoomChat 열기</a></p>
+            </details>
+          </div>
+        </section>
+
         <section className="final-cta">
           <div className="cta-spark"><Sparkles size={22} /></div>
           <span className="section-kicker">YOUR NEXT CONVERSATION STARTS HERE</span>
