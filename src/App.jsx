@@ -234,7 +234,7 @@ function App() {
       <footer className="footer">
         <a className="brand" href="#top"><span className="brand-mark"><MessageCircle size={18} /></span><span>RoomChat</span><i>.</i></a>
         <span>© {new Date().getFullYear()} RoomChat. Made for conversations.</span>
-        <div><a href="https://github.com/xlg77/roomchat" target="_blank" rel="noreferrer">Source</a><a href="https://xlg77.github.io/roomchat/" target="_blank" rel="noreferrer">Open app <ArrowUpRight size={13} /></a></div>
+        <div className="footer-links"><a href="/roomchatdev/about/">소개</a><a href="/roomchatdev/features/">기능</a><a href="/roomchatdev/guide/">이용 방법</a><a href="/roomchatdev/dm/">친구와 DM</a><a href="https://github.com/xlg77/roomchat" target="_blank" rel="noreferrer">Source</a><a href="https://xlg77.github.io/roomchat/" target="_blank" rel="noreferrer">Open app <ArrowUpRight size={13} /></a></div>
       </footer>
     </div>
   );
