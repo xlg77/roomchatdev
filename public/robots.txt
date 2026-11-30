@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xlg77.github.io/roomchatdev/sitemap.xml
