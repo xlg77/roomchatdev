@@ -110,8 +110,8 @@ function App() {
         <section className="hero">
           <div className="hero-copy">
             <div className="eyebrow-pill"><span className="pulse-dot" /> REAL-TIME COMMUNITY <ArrowRight size={14} /></div>
-            <h1>대화가 이어지는<br /><span>새로운 공간.</span></h1>
-            <p className="hero-description">채널을 만들고, 친구와 이야기하고, 이미지와 GIF까지 함께 나누는 실시간 채팅 커뮤니티. 필요한 대화 도구를 한곳에 모았어요.</p>
+            <h1>RoomChat, 대화가<br /><span>이어지는 새로운 공간.</span></h1>
+            <p className="hero-description">RoomChat은 PC와 모바일에서 채널 대화, 친구와의 DM, 이미지와 GIF 공유를 즐길 수 있는 실시간 웹 채팅 커뮤니티입니다.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="https://xlg77.github.io/roomchat/" target="_blank" rel="noreferrer">RoomChat 시작하기 <ArrowRight size={18} /></a>
               <a className="button button-secondary" href="#features">기능 둘러보기</a>
